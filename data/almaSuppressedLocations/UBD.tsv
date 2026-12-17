@@ -470,8 +470,6 @@ HA	LH0102	suppressed
 HA	LH0102P	suppressed
 HA	LH0110	suppressed
 HA	LH0110P	suppressed
-HA	LH0112	suppressed
-HA	LH0112P	suppressed
 HA	LH0150	suppressed
 HA	LH0151	suppressed
 HA	LH0155	suppressed
@@ -502,7 +500,6 @@ HA	LH0320P	suppressed
 HA	LH0323	suppressed
 HA	LH0323P	suppressed
 HA	LH0324	suppressed
-HA	LH0324P	suppressed
 HA	LH0417	suppressed
 HA	LH0430	suppressed
 HA	LH0453	suppressed
@@ -546,6 +543,7 @@ HA	LH2015	suppressed
 HA	LH2016	suppressed
 HA	LH2017	suppressed
 HA	LH2018	suppressed
+HA	LH2019	suppressed
 HA	LH2050	suppressed
 HA	LH2051	suppressed
 HA	LH2052	suppressed
@@ -628,7 +626,6 @@ HA	LH2263	suppressed
 HA	LH2264	suppressed
 HA	LH2265	suppressed
 HA	LH2300	suppressed
-HA	LH2300S	suppressed
 HA	LH2301	suppressed
 HA	LH2301P	suppressed
 HA	LH2302	suppressed
@@ -721,9 +718,7 @@ HA	LH2527	suppressed
 HA	LH2528	suppressed
 HA	LH2550	suppressed
 HA	LH2551	suppressed
-HA	LH2551P	suppressed
 HA	LH2552	suppressed
-HA	LH2552P	suppressed
 HA	LH2553	suppressed
 HA	LH2555	suppressed
 HA	LH2558	suppressed
@@ -731,7 +726,6 @@ HA	LH2562	suppressed
 HA	LH2563	suppressed
 HA	LH2564	suppressed
 HA	LH2565	suppressed
-HA	LH2566	suppressed
 HA	LH2567	suppressed
 HA	LH2568	suppressed
 HA	LH2569	suppressed
@@ -787,7 +781,6 @@ HA	LH2707	suppressed
 HA	LH2707P	suppressed
 HA	LH2708	suppressed
 HA	LH2709	suppressed
-HA	LH2709P	suppressed
 HA	LH2712	suppressed
 HA	LH2713	suppressed
 HA	LH2715	suppressed
@@ -826,6 +819,7 @@ HA	LH2854	suppressed
 HA	LH2855	suppressed
 HA	LH2856	suppressed
 HA	LH2857	suppressed
+HA	LH2858	suppressed
 BHA	Math-Lager	suppressed
 HA	PR_nwiss	suppressed
 	RES_SHARE IN_RS_REQ	suppressed
